@@ -277,7 +277,7 @@ Edit [index.html](index.html) to customize content:
 <!-- Lines ~240-260 -->
 <h2>Ready to work together?</h2>
 <p>Let's discuss your project...</p>
-<a href="mailto:your@email.com" class="btn btn-primary">Get in touch</a>
+<a href="#contact" class="btn btn-primary">Get in touch</a>
 ```
 
 ### Modifying Colors & Styling
@@ -806,7 +806,6 @@ The content, design, code, and materials in this repository are the intellectual
 
 For questions about the site, deployment issues, or feature suggestions:
 
-- **Email**: [your-email@example.com]
 - **Website**: [silvercore.be](https://silvercore.be)
 - **GitHub Issues**: [Report an issue](https://github.com/yourusername/silvercore.be/issues)
 
